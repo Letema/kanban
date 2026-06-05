@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="board-container">
+        <header>
+            <h1>Productivity Kanban Board</h1>
+            <p>Drag and drop tasks to manage your workflow</p>
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="Type a new task here...">
+            <button id="add-task-btn">Add Task</button>
+        </div>
+
+        <div class="lanes">
+            <!-- To Do Column -->
+            <div class="swim-lane" id="todo-lane">
+                <h3 class="heading">To Do</h3>
+            </div>
+
+            <!-- In Progress Column -->
+            <div class="swim-lane" id="progress-lane">
+                <h3 class="heading">In Progress</h3>
+            </div>
+
+            <!-- Done Column -->
+            <div class="swim-lane" id="done-lane">
+                <h3 class="heading">Done</h3>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
